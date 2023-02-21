@@ -64,13 +64,13 @@
 ### View Teams
 * As a manager, I want to be able to see the team that I enter into a league.
 
-### Create a League
+### Create a Team
 * As a team manager, I want to be able to create a team so that I can win the world cup.
   * I would like to be able to enter team details on a clearly laid out form.
     * I would like the website to take me to my team upon completion of the form.
 
 
-### Edit and Delete a Channel
+### Edit and Delete a Team
 * As a team manager, I want to be able to edit and delete my own teams so that I can manage them.
   * I would like to be able to edit team details on a clearly laid out form.
     * I would like to be able to make transfers as well, to change the players at my disposal
