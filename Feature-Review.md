@@ -22,6 +22,12 @@ Fantasy World Cup is a site where managers can make their dream teams based on p
 * Managers can edit and delete their own teams.
 * Managers can view their teams in various leagues.
 
-## 4. Bonus Features
+## 4. Captains
+
+* Managers can create a captain for their team to get double points.
+* Managers can view the captain for their team.
+* Managers can edit the captain on their team to change who gets double points.
+
+## 5. Bonus Features
 
 * Managers can use a search bar to filter players in the transfer market.
