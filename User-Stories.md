@@ -73,4 +73,38 @@
 ### Edit and Delete a Team
 * As a team manager, I want to be able to edit and delete my own teams so that I can manage them.
   * I would like to be able to edit team details on a clearly laid out form.
-    * I would like to be able to make transfers as well, to change the players at my disposal
+
+
+-----------------------
+
+## Player Transfers
+
+### View Players
+* As a manager, I want to be able to see the player info on the transfer market before transfering them in.
+
+### Transfer a player in
+* As a team manager, I want to be able to transfer players in to my teams.
+  * I would like to be able to bring them in the right position.
+
+
+### Remove players from team and get their points based on matchday
+* As a team manager, I want to be able to edit and delete my own transfers so that I can manage them.
+  * I would like to be able to gain points depending on how players performed on given matchdays.
+  * I would like to transfer players out of my team if I want to replace them.
+
+-----------------------
+
+## Leaderboards
+
+### View leaderboards
+* As a manager, I want to be able to see the teams in the league I am competing against so I know what performance to aim for.
+
+### Add team to leaderboard
+* As a manager, I want to be able to add my team to a league's leaderboard if I compete in that league.
+
+### Edit and Delete a Leaderboard
+* I want to see my leaderboard's updated dynamically as new team's score points in the league and swap positions.
+
+### Delete a Leaderboard
+* As a manager, I want to see my team's records removed from the leaderboard if the team is deleted.
+  * If I own a league, and delete it, I want the leaderboard to be deleted as well.
